@@ -1,0 +1,29 @@
+# Sensitive configuration files - DO NOT COMMIT
+**/google-services.json
+**/firebase_app_id_file.json
+!**/*.example
+
+# Environment configuration files
+.env
+.env.local
+*.env
+
+# Configuration files with credentials
+**/config.php
+**/database-config.php
+
+# Build directories
+build/
+.pio/
+.vscode/
+
+# IDE
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
